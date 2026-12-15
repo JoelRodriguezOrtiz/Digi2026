@@ -1,0 +1,50 @@
+{
+  "id": "770PI",
+  "nombre": "Iron003",
+  "estado": "operativa",
+  "reservia_previa": false,
+  "ultima_actualizacion": "2026-12-10",
+  "ubicacion":
+  {
+    "direccion": "Paseo Pasaia 45",
+    "ciudad": "Donosti",
+    "zona": "pasaia"
+  },
+  "tarifas":
+  {
+    "moneda": "EUR",
+    "precio_desbloqueo": "0.53"
+  },
+  "bicicletas":
+          [
+            {
+              "bicicleta1":
+              {
+                "codigo": "501",
+                "modelo": "PX-Rider",
+                "tipo": "urbana",
+                "estado": "disponible",
+                "bateria_pct": 65,
+                "precio_minuto": 0.25
+              },
+              "bicicleta2":
+              {
+                "codigo": "502",
+                "modelo": "QC-Road09",
+                "tipo": "cargo",
+                "estado": "en_uso",
+                "bateria_pct": 25,
+                "precio_minuto": 0.13
+              },
+              "bicicleta3":
+              {
+                "codigo": "503",
+                "modelo": "BM-Riser2000",
+                "tipo": "deportiva",
+                "estado": "mantenimiento",
+                "bateria_pct": 87,
+                "precio_minuto": 0.99
+              }
+            }
+          ]
+}
