@@ -25,7 +25,7 @@ let estacion = require("./bicicleta.json");
 //Enunciados intermedios
 
 //     ¿Cuántas bicicletas hay registradas en la estación?
-       bicicleta.bicicletas[]
+       bicicleta.bicicletas[*]
 //     Muestra el código de la primera bicicleta.
        bicicleta.bicicletas[0].codigo
 //     Muestra el modelo de la segunda bicicleta.
